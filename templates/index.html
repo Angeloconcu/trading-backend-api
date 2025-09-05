@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analisi Finanziaria</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Strumento di Analisi Finanziaria</h1>
+        <div class="form-container">
+            <div class="form-group">
+                <label for="market-type">Tipo di Mercato:</label>
+                <select id="market-type">
+                    <option value="stocks">Azioni</option>
+                    <option value="crypto">Criptovalute</option>
+                    <option value="forex">Forex</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="symbol">Simbolo:</label>
+                <input type="text" id="symbol" placeholder="Es. AAPL, BTC-USD, EURUSD=X">
+            </div>
+            <button id="analyze-btn">Analizza</button>
+        </div>
+        <div id="result-container">
+            <h2>Risultato Analisi</h2>
+            <div id="recommendation"></div>
+            <div id="motivation"></div>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
